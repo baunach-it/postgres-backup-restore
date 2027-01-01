@@ -1,7 +1,7 @@
 ---
-type: concept
-repo: postgres-backup-restore
-status: active
+type: research
+title: Funktionsweise von postgres-backup-restore
+updated: 2026-05-04
 tags: [pg_dump, psql, migration, in-memory]
 ---
 
@@ -37,5 +37,5 @@ Fuer grosse DBs `postgres-backup` (Volume) + `postgres-restore` (Volume oder S3)
 
 ## Bezug
 
-- Workspace-Vault: `stack/env-var-konventionen.md`
-- Doku-Output: `docs/src/content/docs/projekte/docker-images/Postgres-Backup-Restore/uebersicht.md`
+- Workspace: `../../../../../.docs/project/research/docker/postgres/env-var-conventions.md`
+- Doku-Output: `../../../../../docs/src/content/docs/projekte/docker-images/Postgres-Backup-Restore/uebersicht.md`
